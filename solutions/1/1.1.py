@@ -1,6 +1,6 @@
 from collections import Counter
 
-with open('1/1.input') as file:
+with open('solutions/1/1.input') as file:
     data = [line.rstrip() for line in file]
 
 total = 1
